@@ -36,5 +36,12 @@ export const team = [
     role: "Head of DeFi",
     twitter: "https://x.com/0x_Abdul",
     image: placeholder
+  },
+  {
+    name: "Bill Monday",
+    role: "Cult Leader @Monad",
+    twitter: "https://x.com/billmondays", 
+    image: placeholder 
   }
+  
 ];
